@@ -1,18 +1,22 @@
 [build-system]
-requires = ["setuptools>=69", "wheel"]
+requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "context-reviewer"
-version = "0.1.0"
-description = "Context Reviewer pipeline"
+version = "0.2.0"
+description = "Deterministic content analysis pipeline for structured social data review"
+readme = "README.md"
 requires-python = ">=3.12"
+authors = [
+    { name = "Context-Reviewer" }
+]
+
 dependencies = []
 
-[tool.setuptools]
-package-dir = {"" = "."}
+[project.scripts]
+context-reviewer = "main:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["analysis*", "extractor*", "site_gen*", "utils*"]
-exclude = ["tests*", "output*"]
+include = ["extractor*", "analysis*", "site_gen*", "utils*"]
