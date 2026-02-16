@@ -1,0 +1,9 @@
+{
+  "name": "Escalation Patterns",
+  "version": "1.0",
+  "match_type": "keyword",
+  "keywords": [
+    "!!","!!!","shut up","idiot","moron","stupid","dumb",
+    "hate","kill","die","attack","fight","violence","hostile"
+  ]
+}

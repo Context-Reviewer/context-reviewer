@@ -1,0 +1,10 @@
+{
+  "name": "Religious References",
+  "version": "1.0",
+  "match_type": "keyword",
+  "keywords": [
+    "god","jesus","bible","quran","torah","allah",
+    "church","mosque","synagogue","prayer","faith",
+    "religion","holy","sin","heaven","hell","prophet","scripture"
+  ]
+}

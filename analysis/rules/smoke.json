@@ -1,0 +1,6 @@
+{
+  "name": "Smoke Test",
+  "version": "1.0",
+  "match_type": "keyword",
+  "keywords": ["post content", "comment by sean", "reply by sean"]
+}

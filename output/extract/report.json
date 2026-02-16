@@ -1,0 +1,88 @@
+{
+  "generated_at": "2026-02-16T22:46:29.127526Z",
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 2,
+    "topic_counts": {
+      "Smoke Test": 3,
+      "Mentions Sean": 2,
+      "Religious References": 1
+    }
+  },
+  "topics": {
+    "Smoke Test": [
+      {
+        "topic": "Smoke Test",
+        "rule": "Smoke Test",
+        "version": "1.0",
+        "match": "post content",
+        "source_kind": "post",
+        "post_url": "http://snapshot/post/1",
+        "comment_hash": null,
+        "snippet": "This is the post content."
+      },
+      {
+        "topic": "Smoke Test",
+        "rule": "Smoke Test",
+        "version": "1.0",
+        "match": "reply by sean",
+        "source_kind": "comment",
+        "post_url": "http://snapshot/post/1",
+        "comment_hash": "6c1b793187a89eee9e969ae37da310b157f7472d8403a06f05c151ad348539a1",
+        "snippet": "This is a reply by Sean."
+      },
+      {
+        "topic": "Smoke Test",
+        "rule": "Smoke Test",
+        "version": "1.0",
+        "match": "comment by sean",
+        "source_kind": "comment",
+        "post_url": "http://snapshot/post/1",
+        "comment_hash": "ef27edaa1dc672de911d2dfe925b90ad81f14ab91dd4f89f9fa455fcc98cd1f0",
+        "snippet": "This is a comment by Sean, but also God is real."
+      }
+    ],
+    "Mentions Sean": [
+      {
+        "topic": "Mentions Sean",
+        "rule": "Mentions Sean",
+        "version": "1.0",
+        "match": "sean",
+        "source_kind": "comment",
+        "post_url": "http://snapshot/post/1",
+        "comment_hash": "6c1b793187a89eee9e969ae37da310b157f7472d8403a06f05c151ad348539a1",
+        "snippet": "This is a reply by Sean."
+      },
+      {
+        "topic": "Mentions Sean",
+        "rule": "Mentions Sean",
+        "version": "1.0",
+        "match": "sean",
+        "source_kind": "comment",
+        "post_url": "http://snapshot/post/1",
+        "comment_hash": "ef27edaa1dc672de911d2dfe925b90ad81f14ab91dd4f89f9fa455fcc98cd1f0",
+        "snippet": "This is a comment by Sean, but also God is real."
+      }
+    ],
+    "Religious References": [
+      {
+        "topic": "Religious References",
+        "rule": "Religious References",
+        "version": "1.0",
+        "match": "god",
+        "source_kind": "comment",
+        "post_url": "http://snapshot/post/1",
+        "comment_hash": "ef27edaa1dc672de911d2dfe925b90ad81f14ab91dd4f89f9fa455fcc98cd1f0",
+        "snippet": "This is a comment by Sean, but also God is real."
+      }
+    ]
+  },
+  "contradictions": {
+    "count": 0,
+    "examples": []
+  },
+  "intrusion": {
+    "count": 0,
+    "examples": []
+  }
+}

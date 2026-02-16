@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "context-reviewer"
+version = "0.1.0"
+description = "Context Reviewer pipeline"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["analysis*", "extractor*", "site_gen*", "utils*"]
+exclude = ["tests*", "output*"]
