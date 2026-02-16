@@ -11,12 +11,11 @@ requires-python = ">=3.12"
 authors = [
     { name = "Context-Reviewer" }
 ]
-
 dependencies = []
 
 [project.scripts]
-context-reviewer = "main:main"
+context-reviewer = "context_reviewer.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["extractor*", "analysis*", "site_gen*", "utils*"]
+include = ["context_reviewer*", "extractor*", "analysis*", "site_gen*", "utils*"]
